@@ -2,16 +2,11 @@
 
 # Cell Tour, Life's Properties and Evolution[]{.indexref entry="Evolution"}, Studying Cells
 
-*Life's domains*[]{.indexref entry="domains" bold=""}*, scientific
-method, cell structures, Study methods (microscopy*[]{.indexref
-entry="microscopy"}*, cell fractionation, functional analyses); Common
-ancestry, Genetic variation, Evolution*[]{.indexref entry="evolution"}*,
-Species diversity*
+Life's domains, scientific method, cell structures, Study methods (microscopy, cell fractionation, functional analyses); Common ancestry, Genetic variation, Evolution, Species diversity
 
 **Reminder:** For inactive *links,* google key words/terms for
 alternative resources.
 
-![](media/image1.png)
 
 **CELLS:** *Left,* Robert Hooke's drawing of cork slices seen through a
 microscope from his 1665 *Micrographia;* Right, a monk's cell.
@@ -23,35 +18,15 @@ cell and molecular biology, many of which earned their researchers Nobel
 and other prizes. But let's begin here with a *Tale of Roberts*, two
 among many giants of science in the renaissance and age of enlightenment
 whose seminal studies came too early to win such coveted
-prizes.[]{.indexref entry="Nobel Prize" bold=""}
+prizes.
 
-One of these, **Robert Boyle**[]{.indexref entry="Robert Boyle"
-bold=""}, was born in 1627 to wealthy, aristocrat parents. In his teens,
-after the customary *Grand Tour* of renaissance Europe (France, Greece,
-Italy...) and the death of his father, he returned to England in 1644,
-heir to great wealth. In the mid 1650s he moved from his estates where
-he had already set about studying physics and chemistry, to Oxford.
-There he built a laboratory with his own money to do experiments on the
-behavior of gasses under pressure. With some help, he discovered
-*Boyle's Law*[]{.indexref entry="Boyle’s Law" bold=""}, confirming that
-the gasses obey mathematical rules. He is also credited with showing
-that light could travel through a vacuum, that something in air enables
-combustion, that sound travels through air in waves, that heat and
-particulate motion were related, and that the practice of alchemy was
-bogus! In fact, Boyle pretty much converted alchemy to chemistry by
-performing *chemical analysis*, a term he coined.
+One of these, **Robert Boyle** was born in 1627 to wealthy, aristocrat parents. In his teens,
+after the customary *Grand Tour* of renaissance Europe (France, Greece, Italy...) and the death of his father, he returned to England in 1644, heir to great wealth. In the mid 1650s he moved from his estates where he had already set about studying physics and chemistry, to Oxford. There he built a laboratory with his own money to do experiments on the behavior of gasses under pressure. With some help, he discovered *Boyle's Law*, confirming that the gasses obey mathematical rules. He is also credited with showing that light could travel through a vacuum, that something in air enables combustion, that sound travels through air in waves, that heat and particulate motion were related, and that the practice of alchemy was bogus! In fact, Boyle pretty much converted alchemy to chemistry by performing *chemical analysis*, a term he coined.
 
-As a chemist, he also rejected the old Greek concept of the elements:
-earth, air, fire, and water.[]{.indexref entry="elements" bold=""}
-Instead, he defined elements as we still do today: the element is the
-smallest component of a substance that cannot be further chemically
-subdivided. He did this a century before Antoine Lavoisier listed and
-defined the first elements[]{.indexref entry="elements" bold=""}! Based
-on his physical studies and chemical analyses, Boyle even believed that
-the indivisible units of elements were atoms[]{.indexref entry="atoms"
-bold=""}, and that the behavior of elements could be explained by the
-motion of atoms. Finally, Boyle codified in print the scientific
-method[]{.indexref entry="scientific method" bold=""} that made him a
+As a chemist, he also rejected the old Greek concept of the elements: earth, air, fire, and water. Instead, he defined elements as we still do today: the element is the smallest component of a substance that cannot be further chemically subdivided. He did this a century before Antoine Lavoisier listed and
+defined the first elements! Based on his physical studies and chemical analyses, Boyle even believed that
+the indivisible units of elements were atoms, and that the behavior of elements could be explained by the
+motion of atoms. Finally, Boyle codified in print the scientific method that made him a
 successful experimental scientist.
 
 The second of our renaissance Roberts was **Robert Hooke**[]{.indexref
